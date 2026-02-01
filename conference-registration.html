@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Conference Registration</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+        }
+    </style>
+</head>
+<body class="m-3">
+    
+    <h1 class="text-center">Conference Registration</h1>
+    
+    <form>
+        <!-- Name input, required and max 70 chars -->
+        <label for="name" class="form-label">Name *</label>
+        <input type="text" class="form-control" id="name" name="name" maxlength="70" required>
+        
+        <!-- Password -->
+        <label for="password" class="form-label">Password *</label>
+        <input type="password" class="form-control" id="password" name="password" required>
+        
+        <!-- T-shirt dropdown, everyone gets a free shirt -->
+        <label for="email" class="form-label">Email *</label>
+        <input type="email" class="form-control" id="email" name="email" required>
+        
+        <!-- T-shirt size -->
+        <label for="tshirt" class="form-label">T-Shirt Size *</label>
+        <select class="form-control" id="tshirt" name="tshirt" required>
+            <option value="">Choose...</option>
+            <option value="small">Small</option>
+            <option value="medium">Medium</option>
+            <option value="large">Large</option>
+        </select>
+        
+        <!-- Date of birth -->
+        <label for="dob" class="form-label">Date of Birth *</label>
+        <input type="date" class="form-control" id="dob" name="dob" required>
+        
+        <!-- Email updates -->
+        <label class="form-label">Receive Email Updates? *</label>
+        <div class="form-check">
+            <input class="form-check-input" type="radio" name="updates" id="updates-yes" value="yes" required>
+            <label class="form-check-label" for="updates-yes">Yes</label>
+        </div>
+        <div class="form-check">
+            <input class="form-check-input" type="radio" name="updates" id="updates-no" value="no" required>
+            <label class="form-check-label" for="updates-no">No</label>
+        </div>
+        
+        <!-- Sessions -->
+        <label class="form-label">Choose Sessions</label>
+        <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="morning" name="morning" value="morning">
+            <label class="form-check-label" for="morning">Morning Session</label>
+        </div>
+        <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="afternoon" name="afternoon" value="afternoon">
+            <label class="form-check-label" for="afternoon">Afternoon Session</label>
+        </div>
+        
+        <!-- Special requests -->
+        <label for="requests" class="form-label">Special Requests</label>
+        <textarea class="form-control" id="requests" name="requests" rows="7" cols="70"></textarea>
+        
+        <!-- Submit -->
+        <input type="submit" class="btn btn-primary mt-3" value="Register">
+    </form>
+    
+</body>
+</html>

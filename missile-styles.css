@@ -1,0 +1,34 @@
+body {
+    padding: 20px;
+    background-color: lightgray;
+}
+
+h1 {
+    text-align: center;
+}
+
+/* Make links display as blocks so they stack */
+a {
+    display: block;
+    text-decoration: none;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* Test alert - less noticeable */
+#test-only {
+    background-color: gray;
+    color: white;
+    border: 1px solid black;
+}
+
+/* Real alert - very noticeable */
+#real-alert {
+    background-color: red;
+    color: white;
+    border: 3px solid darkred;
+    font-size: 24px;
+    font-weight: bold;
+}
